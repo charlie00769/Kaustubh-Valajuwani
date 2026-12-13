@@ -3,7 +3,7 @@
 <h3 align="center">🚀 AI Enthusiast | Computer Vision Developer | Future Systems Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+%26+ML+Developer; Artificial intelligence +Computer+Vision+Engineer;Cloud+%26+Serverless+Explorer;Always+Learning+New+Things&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+%26+ML+Developer;Computer+Vision+Engineer;Cloud+%26+Serverless+Explorer;Always+Learning+New+Things&center=true&width=500&height=45">
 </p>
 
 ---
